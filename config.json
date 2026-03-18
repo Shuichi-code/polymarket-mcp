@@ -1,0 +1,10 @@
+{
+  "wallet": {
+    "private_key_env": "POLY_PRIVATE_KEY"
+  },
+  "safety": {
+    "max_bet_size": 10,
+    "max_daily_exposure": 50,
+    "require_approval": true
+  }
+}
